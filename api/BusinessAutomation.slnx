@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/BusinessAutomation.Api/BusinessAutomation.Api.csproj" Id="4066d078-85f2-4cb4-a7c4-a608954ec3ea" />
+  <Project Path="src/BusinessAutomation.Application/BusinessAutomation.Application.csproj" Id="8abb50ee-3168-4ce8-8b1b-e41763684d2f" />
+  <Project Path="src/BusinessAutomation.Domain/BusinessAutomation.Domain.csproj" Id="ed4c7fc8-dfb2-4c13-a9ef-ee1b62d065b8" />
+  <Project Path="src/BusinessAutomation.Infrastructure/BusinessAutomation.Infrastructure.csproj" Id="2c8ed73a-905a-4574-aeb1-2d2344450c80" />
+</Solution>

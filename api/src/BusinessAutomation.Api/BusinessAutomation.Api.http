@@ -1,0 +1,6 @@
+@BusinessAutomation.Api_HostAddress = http://localhost:5195
+
+GET {{BusinessAutomation.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

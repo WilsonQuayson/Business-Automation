@@ -1,0 +1,26 @@
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Node.js
+node_modules/
+dist/
+*.local
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
